@@ -30,3 +30,11 @@ https://github.com/Suchitra-Santra/Password-Strength-Analyzer
 - 🔹 Clean and simple user interface
 
 ---
+## 🧰 Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| HTML5 | Page Structure |
+| CSS3 | Styling & Responsive Design |
+| JavaScript | Password Validation Logic |
+| Vercel | Deployment |
