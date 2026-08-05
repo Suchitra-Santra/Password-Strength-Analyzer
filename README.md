@@ -123,3 +123,16 @@ Run the project by opening `index.html` in your web browser.
 
 ---
 
+---
+
+## 🎯 Future Enhancements
+
+- Password Generator
+- Copy Password Button
+- Dark Mode Support
+- Password Visibility Toggle
+- Password Breach Checker
+- Password Entropy Calculation
+- Multi-language Support
+
+---
