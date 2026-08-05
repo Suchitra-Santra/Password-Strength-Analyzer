@@ -103,4 +103,23 @@ Password-Strength-Analyzer/
 
 <img width="1920" height="874" alt="Screenshot (259)" src="https://github.com/user-attachments/assets/0f5f85da-dabb-4020-899c-a2691d4ea39d" />
 
+---
+
+## 💻 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Suchitra-Santra/Password-Strength-Analyzer.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd Password-Strength-Analyzer
+```
+
+Run the project by opening `index.html` in your web browser.
+
+---
 
