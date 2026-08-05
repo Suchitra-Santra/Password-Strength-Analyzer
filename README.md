@@ -38,3 +38,23 @@ https://github.com/Suchitra-Santra/Password-Strength-Analyzer
 | CSS3 | Styling & Responsive Design |
 | JavaScript | Password Validation Logic |
 | Vercel | Deployment |
+
+---
+
+## 📊 Password Evaluation Criteria
+
+The application checks whether the password contains:
+
+- ✔ At least 8 characters
+- ✔ Uppercase letters (A–Z)
+- ✔ Lowercase letters (a–z)
+- ✔ Numbers (0–9)
+- ✔ Special symbols (!, @, #, $, %, &, etc.)
+
+Based on these checks, the password is classified as:
+
+- 🔴 Weak
+- 🟡 Medium
+- 🟢 Strong
+
+---
