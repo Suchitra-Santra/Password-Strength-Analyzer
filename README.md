@@ -1,1 +1,5 @@
-Password Strength Analyzer
+# 🔒 Password Strength Analyzer
+
+A modern web application that analyzes password strength in real time and provides instant feedback to help users create stronger and more secure passwords. The application evaluates password complexity based on multiple security criteria and displays an easy-to-understand strength indicator.
+
+---
