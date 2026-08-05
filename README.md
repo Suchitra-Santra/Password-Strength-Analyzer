@@ -50,6 +50,7 @@ The application checks whether the password contains:
 - ✔ Lowercase letters (a–z)
 - ✔ Numbers (0–9)
 - ✔ Special symbols (!, @, #, $, %, &, etc.)
+- ✔ No Space
 
 Based on these checks, the password is classified as:
 
