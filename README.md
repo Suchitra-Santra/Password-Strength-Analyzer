@@ -59,3 +59,21 @@ Based on these checks, the password is classified as:
 - 🟢 Strong
 
 ---
+
+## 📁 Folder Structure
+
+```text
+Password-Strength-Analyzer/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── screenshots/
+    ├── home.png
+    ├── weak.png
+    ├── medium.png
+    └── strong.png
+```
+
+---
