@@ -18,3 +18,15 @@ https://password-strength-analyzer-ruby.vercel.app
 https://github.com/Suchitra-Santra/Password-Strength-Analyzer
 
 ---
+## ✨ Key Features
+
+- 🔹 Real-time password strength analysis
+- 🔹 Interactive strength meter
+- 🔹 Instant validation while typing
+- 🔹 Detects uppercase and lowercase letters
+- 🔹 Detects numbers and special characters
+- 🔹 Checks minimum password length
+- 🔹 Responsive design for desktop and mobile
+- 🔹 Clean and simple user interface
+
+---
