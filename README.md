@@ -147,3 +147,13 @@ Contributions are welcome!
 5. Open a Pull Request.
 
 ---
+
+## 👩‍💻 Author
+
+**Suchitra Santra**
+- GitHub: https://github.com/Suchitra-Santra
+---
+
+## ⭐ Support
+
+If you like this project, don't forget to ⭐ star the repository on GitHub!
