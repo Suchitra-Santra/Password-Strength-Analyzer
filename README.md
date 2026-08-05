@@ -123,7 +123,6 @@ Run the project by opening `index.html` in your web browser.
 
 ---
 
----
 
 ## 🎯 Future Enhancements
 
