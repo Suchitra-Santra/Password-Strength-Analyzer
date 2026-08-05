@@ -77,3 +77,30 @@ Password-Strength-Analyzer/
 ```
 
 ---
+## 📷 Screenshots
+
+### 🏠 Home Screen
+
+<img width="1920" height="868" alt="Screenshot (255)" src="https://github.com/user-attachments/assets/f7066a34-b86a-4e51-aeec-ff6d8f53dccd" />
+
+
+### 🔴 Weak Password
+
+<img width="1906" height="873" alt="Screenshot (256)" src="https://github.com/user-attachments/assets/148b3941-ab2d-4b7f-ada2-303d98516f16" />
+
+
+### 🟡 Medium Password
+
+<img width="1920" height="849" alt="Screenshot (257)" src="https://github.com/user-attachments/assets/50e84a16-5dae-4cb3-9d4f-ef6d87581a61" />
+
+
+### 🟢 Strong Password
+
+<img width="1920" height="848" alt="Screenshot (258)" src="https://github.com/user-attachments/assets/2b723c6b-e591-464c-9763-0ca90a249450" />
+
+
+### 🔵 Very Strong Password
+
+<img width="1920" height="874" alt="Screenshot (259)" src="https://github.com/user-attachments/assets/0f5f85da-dabb-4020-899c-a2691d4ea39d" />
+
+
